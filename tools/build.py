@@ -113,9 +113,9 @@ def cursor(color, name=None, on="#ffffff", size=19):
 EASE = "cubic-bezier(.22,1,.36,1)"
 INOUT = "cubic-bezier(.65,0,.35,1)"
 
-# ------------------------------------------------------------------ 1. hero
+# ------------------------------------------------------------------ 1. intro
 
-def hero(t):
+def intro(t):
     W, H = 1200, 690
     size = 92
     top = "Exploring the boundaries of"
@@ -400,7 +400,7 @@ def stack(t):
     return svg(t, W, H, "Stack", ". ".join(f"{k}: {v}" for k, v in STACK) + ".", "", c)
 
 if __name__ == "__main__":
-    for fn in (hero, team, numbers, system, stack):
+    for fn in (intro, team, numbers, system, stack):
         for n, t in THEMES.items():
             p = ROOT / "assets" / f"{fn.__name__}-{n}.svg"
             p.write_text(fn(t))
