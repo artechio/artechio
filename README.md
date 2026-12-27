@@ -1,8 +1,8 @@
 <a href="https://artechio.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Exploring the boundaries of Art &amp; Technology. Artech I/O: brand, product and the systems behind them, designed, built and launched by Sajjad Taghizade." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
+    <img src="assets/intro-dark.svg" alt="Exploring the boundaries of Art &amp; Technology. Artech I/O: brand, product and the systems behind them, designed, built and launched by Sajjad Taghizade." width="100%">
   </picture>
 </a>
 
