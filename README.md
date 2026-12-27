@@ -1,23 +1,49 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Art & Technology. Art &, set in italic serif inside a design-tool selection box with green handles and a Text label, above TECHNOLOGY in tall capitals. Artech I/O, an independent design and engineering studio. Brand, interface and software, taken from first sketch to shipped product." width="100%">
-</picture>
+<a href="https://artechio.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-dark.svg" alt="Exploring the boundaries of Art &amp; Technology. Artech I/O: brand, product and the systems behind them, designed, built and launched by Sajjad Taghizade." width="100%">
+  </picture>
+</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/identity-light.svg">
-  <img src="assets/identity-dark.svg" alt="Fig. 01, whoami. A halftone portrait rendered as a 56 by 56 grid of dots, beside a terminal readout: name Sajjad Taghizade, handle artechio, practice design and engineering by one person, studio Artech I/O after hours, base Global, on GitHub since 2014, focus on interfaces, brand, web, extensions and desktop, stance local-first and private by default. Self-taught, and still too curious to stop." width="100%">
-</picture>
+<a href="https://artechio.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/team-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/team-light.svg">
+    <img src="assets/team-dark.svg" alt="A team of nine, a team of one. Nine cursors, from brand strategist to project manager, each drag a piece of a halftone portrait into place, and together they make one person. Self-taught, and still too curious to stop. Studio: Artech I/O. On GitHub since 2014. Based: Global. Builds local-first, private by default." width="100%">
+  </picture>
+</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/specimen-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/specimen-light.svg">
-  <img src="assets/specimen-dark.svg" alt="Fig. 02, Specimen. What: interfaces and design systems, brand identities, web applications, browser extensions, desktop software. With: Figma, TypeScript, React, Next.js, Tailwind, shadcn/ui, Rust, Tauri, Node.js, WordPress, set as a type waterfall. How: I don't follow paths, I draw them; a one-man studio with the soul of a full-blown agency; too curious to stop; building the kind of team I once needed. Below, the palette of this page with hex values." width="100%">
-</picture>
+<a href="https://artechio.com/work/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
+    <img src="assets/numbers-dark.svg" alt="The work in numbers: 200+ brand identities, 50+ websites, 1,000+ artworks, around 5,000 deliverables, 12+ years, 6 countries." width="100%">
+  </picture>
+</a>
+
+<a href="https://github.com/artechio/design-system">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/system-light.svg">
+    <img src="assets/system-dark.svg" alt="Take the whole kit. The controls behind artechio.com, open source under MIT: 97 controls in 8 groups, left to right and right to left, no dependencies." width="100%">
+  </picture>
+</a>
+
+<a href="https://artechio.com/stack/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img src="assets/stack-dark.svg" alt="Design: Figma, Adobe Creative Cloud. Frontend: React, React Native, Expo, WordPress, Webflow. Languages: TypeScript, JavaScript, PHP. AI: Claude, Cursor, Codex. Data: PostgreSQL, MariaDB, Redis. Infrastructure: Cloudflare, Hetzner, Docker, Nginx. Tooling: Node.js, Git, GitHub." width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://artechio.com/">artechio.com</a>
+  <a href="https://artechio.com/contact/"><b>Let’s talk</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://artechio.com/work/">Work</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/artechio/design-system">Design system</a>
   &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/lunaticbrain">LinkedIn</a>
   &nbsp;·&nbsp;
